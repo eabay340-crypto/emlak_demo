@@ -1,0 +1,13 @@
+{
+  "name": "emlak-demo-site",
+  "version": "1.0.0",
+  "description": "Lüks Gayrimenkul Demo Web Sitesi",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
